@@ -15,6 +15,18 @@ Everything on this page is a plain README. The graphics are SVGs drawn
 nightly by [this repo's own workflow](.github/workflows/stats.yml) —
 no stats cards, no widgets, nothing that can rate-limit or go dark.
 
+### Selected builds
+
+| | Project | What it does |
+|---|---|---|
+| 📑 | [**SEC_MCP**](https://github.com/alanvaa06/SEC_MCP) | MCP server for SEC EDGAR: filing text, XBRL financials, insider and institutional ownership, every figure traceable to its filing |
+| 🇲🇽 | [**CNBV_MCP**](https://github.com/alanvaa06/CNBV_MCP) | MCP server for public financial data and regulation from Mexico's banking and securities regulator (in design) |
+| 📐 | [**finport-optengine**](https://github.com/alanvaa06/finport-optengine) | Multi-asset portfolio optimization (mean-variance, risk parity, HRP, Black-Litterman, CVaR), on [PyPI](https://pypi.org/project/finport-optengine/) |
+| 🗄️ | [**finport-datapipeline**](https://github.com/alanvaa06/finport-datapipeline) | A local, versioned store of public economic and company data |
+| 🏦 | [**13F_fillings**](https://github.com/alanvaa06/13F_fillings) | SEC 13F-HR pipeline: parses and classifies institutional holdings, tracks quarter-over-quarter changes |
+| 🔗 | [**ai-value-chain-tracker**](https://github.com/alanvaa06/ai-value-chain-tracker) | Multi-agent system that maps the AI-infrastructure value chain and scores public equities 0-100 |
+| 🧰 | [**battle_tested_skills**](https://github.com/alanvaa06/battle_tested_skills) | Open-source Claude Code skills for the CFA and quant community |
+
 <img src="assets/h-contributions.svg" width="100%" alt="contributions">
 
 <img src="assets/stats-activity.svg" width="100%" alt="Total contributions over the past year, with honest weekly columns">
